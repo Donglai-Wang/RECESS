@@ -1,0 +1,12 @@
+# build output (the release file is RECESS.html in the repo root)
+dist/
+
+# local tooling and scratch
+tools/node_modules/
+review/
+raw_downloads/
+raw_music/
+scripts_sfx/
+scripts_music/
+scripts/p_*.js
+*.log
