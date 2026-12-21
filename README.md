@@ -78,7 +78,9 @@ node build.js        # → dist/RECESS.html
 ## Contributors
 
 - **[Donglai Wang](https://github.com/Donglai-Wang)**: creator, game design and direction, playtesting.
+- **[Tim Wu](https://github.com/timwu172)**: creator of the lite eddition 
 - **Claude** (Anthropic): AI pair programmer.
+  
 
 ## Credits
 
@@ -89,4 +91,4 @@ node build.js        # → dist/RECESS.html
 
 ## License
 
-[MIT](LICENSE) © 2026 Donglai Wang. Third-party assets keep their own licences (see Credits).
+[MIT](LICENSE) © 2026 Donglai Wang Tim Wu. Third-party assets keep their own licences (see Credits).
